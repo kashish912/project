@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="UTF-8" />
+
+    <!-- Responsive design for mobile & desktop -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Font Awesome icons CDN for UI icons -->
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+    <!-- External CSS stylesheet -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <!-- Page title -->
+    <title>Sign in & Sign up Form</title>
+</head>
+
+<body>
+
+    <!-- ================= MAIN CONTAINER ================= -->
+    <div class="container">
+
+        <!-- ===== FORMS CONTAINER ===== -->
+        <div class="forms-container">
+            <div class="signin-signup">
+
+                <!-- ================= SIGN IN FORM ================= -->
+                <form action="#" class="sign-in-form">
+                    <h2 class="title">Sign in</h2>
+
+                    <!-- Username field -->
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Username" />
+                    </div>
+
+                    <!-- Password field -->
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" />
+                    </div>
+
+                    <!-- Login button -->
+                    <input type="submit" value="Login" class="btn solid" />
+
+                    <!-- Social login text -->
+                    <p class="social-text">Or Sign in with social media platforms</p>
+
+                    <!-- Social media login icons -->
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </form>
+
+                <!-- ================= SIGN UP FORM ================= -->
+                <form action="#" class="sign-up-form">
+                    <h2 class="title">Sign up</h2>
+
+                    <!-- Username field -->
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Username" />
+                    </div>
+
+                    <!-- Email field -->
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" />
+                    </div>
+
+                    <!-- Password field -->
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" />
+                    </div>
+
+                    <!-- Signup button -->
+                    <input type="submit" class="btn" value="Sign up" />
+
+                    <!-- Social signup text -->
+                    <p class="social-text">Or Sign up with social media platforms</p>
+
+                    <!-- Social media signup icons -->
+                    <div class="social-media">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <!-- ================= PANELS CONTAINER ================= -->
+        <div class="panels-container">
+
+            <!-- ===== LEFT PANEL (VISIBLE ON SIGN IN) ===== -->
+            <div class="panel left-panel">
+                <div class="content">
+                    <h3>New here ?</h3>
+                    <p>
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                    <!-- Button triggers transition to Sign Up form -->
+                    <button class="btn transparent" id="sign-up-btn">
+                        Sign up
+                    </button>
+                </div>
+
+                <!-- Left panel illustration -->
+                <img src="img/log.svg" class="image" alt="Login Illustration" />
+            </div>
+
+            <!-- ===== RIGHT PANEL (VISIBLE ON SIGN UP) ===== -->
+            <div class="panel right-panel">
+                <div class="content">
+                    <h3>One of us ?</h3>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                    <!-- Button triggers transition to Sign In form -->
+                    <button class="btn transparent" id="sign-in-btn">
+                        Sign in
+                    </button>
+                </div>
+
+                <!-- Right panel illustration -->
+                <img src="img/register.svg" class="image" alt="Register Illustration" />
+            </div>
+
+        </div>
+    </div>
+
+    <!-- External JavaScript for animations & form switching -->
+    <script src="app.js"></script>
+
+</body>
+</html>
